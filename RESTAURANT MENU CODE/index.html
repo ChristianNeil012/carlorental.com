@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CARLO RENTAL MOTOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-motorcycle"></i> CARLO RENTAL MOTOR
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#fleet">Fleet</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+
+        <div class="hero" id="home">
+            <h1>🏍️ CARLO RENTAL MOTOR</h1>
+            <p class="tagline">Ride Reliable • Pay Affordable • Go Anywhere</p>
+            <p class="sub-tagline">Your trusted motorcycle rental partner – hourly, daily, or weekly rates.</p>
+            <a href="#booking" class="btn-hero">Book a Motor Now</a>
+        </div>
+    </header>
+
+    <!-- ABOUT / WHY US -->
+    <section class="about-section">
+        <h2>Why Choose CARLO RENTAL MOTOR?</h2>
+        <div class="about-grid">
+            <div class="about-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Well-Maintained</h3>
+                <p>All units are regularly serviced and safety-checked.</p>
+            </div>
+            <div class="about-card">
+                <i class="fas fa-tag"></i>
+                <h3>Affordable Rates</h3>
+                <p>Competitive pricing with no hidden charges.</p>
+            </div>
+            <div class="about-card">
+                <i class="fas fa-clock"></i>
+                <h3>Flexible Duration</h3>
+                <p>Rent by the hour, day, or week – your choice.</p>
+            </div>
+            <div class="about-card">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>We're always ready to assist you on the road.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLEET / MOTORCYCLES -->
+    <section class="fleet-section" id="fleet">
+        <h2>Our Motorcycle Fleet</h2>
+        <div class="menu" id="fleetContainer">
+            <!-- Motor 1 -->
+            <div class="card">
+                <div class="motor-icon">🏍️</div>
+                <h2>Honda Click 125i</h2>
+                <p class="type">Automatic Scooter</p>
+                <div class="specs">
+                    <span><i class="fas fa-gas-pump"></i> 45 km/L</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 125cc</span>
+                </div>
+                <div class="pricing">
+                    <p>Hourly: <strong>$3.00</strong></p>
+                    <p>Daily: <strong>$15.00</strong></p>
+                </div>
+                <button onclick="addToCart('Honda Click 125i', 3, 15)">Rent Now</button>
+            </div>
+
+            <!-- Motor 2 -->
+            <div class="card">
+                <div class="motor-icon">🏍️</div>
+                <h2>Yamaha Mio i 125</h2>
+                <p class="type">Automatic Scooter</p>
+                <div class="specs">
+                    <span><i class="fas fa-gas-pump"></i> 48 km/L</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 125cc</span>
+                </div>
+                <div class="pricing">
+                    <p>Hourly: <strong>$3.50</strong></p>
+                    <p>Daily: <strong>$17.00</strong></p>
+                </div>
+                <button onclick="addToCart('Yamaha Mio i 125', 3.5, 17)">Rent Now</button>
+            </div>
+
+            <!-- Motor 3 -->
+            <div class="card">
+                <div class="motor-icon">🏍️</div>
+                <h2>Honda XRM 125</h2>
+                <p class="type">Underbone / Manual</p>
+                <div class="specs">
+                    <span><i class="fas fa-gas-pump"></i> 50 km/L</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 125cc</span>
+                </div>
+                <div class="pricing">
+                    <p>Hourly: <strong>$2.50</strong></p>
+                    <p>Daily: <strong>$12.00</strong></p>
+                </div>
+                <button onclick="addToCart('Honda XRM 125', 2.5, 12)">Rent Now</button>
+            </div>
+
+            <!-- Motor 4 -->
+            <div class="card">
+                <div class="motor-icon">🏍️</div>
+                <h2>Kawasaki Rouser 200</h2>
+                <p class="type">Manual Motorcycle</p>
+                <div class="specs">
+                    <span><i class="fas fa-gas-pump"></i> 35 km/L</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 200cc</span>
+                </div>
+                <div class="pricing">
+                    <p>Hourly: <strong>$5.00</strong></p>
+                    <p>Daily: <strong>$25.00</strong></p>
+                </div>
+                <button onclick="addToCart('Kawasaki Rouser 200', 5, 25)">Rent Now</button>
+            </div>
+
+            <!-- Motor 5 -->
+            <div class="card">
+                <div class="motor-icon">🏍️</div>
+                <h2>Suzuki Raider 150</h2>
+                <p class="type">Sports Underbone</p>
+                <div class="specs">
+                    <span><i class="fas fa-gas-pump"></i> 40 km/L</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 150cc</span>
+                </div>
+                <div class="pricing">
+                    <p>Hourly: <strong>$4.00</strong></p>
+                    <p>Daily: <strong>$20.00</strong></p>
+                </div>
+                <button onclick="addToCart('Suzuki Raider 150', 4, 20)">Rent Now</button>
+            </div>
+
+            <!-- Motor 6 -->
+            <div class="card">
+                <div class="motor-icon">🏍️</div>
+                <h2>Yamaha NMAX 155</h2>
+                <p class="type">Premium Automatic</p>
+                <div class="specs">
+                    <span><i class="fas fa-gas-pump"></i> 42 km/L</span>
+                    <span><i class="fas fa-tachometer-alt"></i> 155cc</span>
+                </div>
+                <div class="pricing">
+                    <p>Hourly: <strong>$4.50</strong></p>
+                    <p>Daily: <strong>$22.00</strong></p>
+                </div>
+                <button onclick="addToCart('Yamaha NMAX 155', 4.5, 22)">Rent Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING & RENTAL SUMMARY -->
+    <section class="booking-section" id="booking">
+        <div class="booking-container">
+            <!-- Booking Form -->
+            <div class="booking-form">
+                <h2><i class="fas fa-calendar-check"></i> Book Your Rental</h2>
+                <form id="rentalForm">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> Full Name</label>
+                        <input type="text" id="custName" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-phone"></i> Contact Number</label>
+                        <input type="tel" id="custContact" placeholder="Enter contact number" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-motorcycle"></i> Select Motorcycle</label>
+                        <select id="vehicleSelect">
+                            <option value="">-- Choose a Motor --</option>
+                            <option value="Honda Click 125i" data-hourly="3" data-daily="15">Honda Click 125i</option>
+                            <option value="Yamaha Mio i 125" data-hourly="3.5" data-daily="17">Yamaha Mio i 125</option>
+                            <option value="Honda XRM 125" data-hourly="2.5" data-daily="12">Honda XRM 125</option>
+                            <option value="Kawasaki Rouser 200" data-hourly="5" data-daily="25">Kawasaki Rouser 200</option>
+                            <option value="Suzuki Raider 150" data-hourly="4" data-daily="20">Suzuki Raider 150</option>
+                            <option value="Yamaha NMAX 155" data-hourly="4.5" data-daily="22">Yamaha NMAX 155</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-clock"></i> Rental Duration</label>
+                        <select id="durationType">
+                            <option value="hourly">Per Hour</option>
+                            <option value="daily">Per Day</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-calendar-alt"></i> Start Date</label>
+                        <input type="date" id="startDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-clock"></i> Duration (hours/days)</label>
+                        <input type="number" id="durationQty" min="1" value="1" required>
+                    </div>
+                    <button type="button" class="btn-book" onclick="bookNow()"><i class="fas fa-check-circle"></i> Confirm Booking</button>
+                </form>
+            </div>
+
+            <!-- Rental Summary / Cart -->
+            <div class="rental-summary">
+                <h2><i class="fas fa-shopping-cart"></i> Rental Cart</h2>
+                <div id="cartContainer">
+                    <ul id="cart"></ul>
+                    <p class="no-items" id="emptyCartMsg">No motorcycles in cart yet.</p>
+                </div>
+                <hr>
+                <h2>Total: $<span id="total">0.00</span></h2>
+                <button class="btn-pay" onclick="checkout()"><i class="fas fa-motorcycle"></i> Complete Rental</button>
+                <button class="btn-clear" onclick="clearCart()"><i class="fas fa-trash"></i> Clear Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <h2><i class="fas fa-map-marker-alt"></i> Contact Us</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-map-pin"></i>
+                <h3>Address</h3>
+                <p>123 Rizal Avenue, Brgy. Centro<br>Manila, Philippines</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-phone-alt"></i>
+                <h3>Phone</h3>
+                <p>+63 912 345 6789<br>+63 998 765 4321</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>carlorental@motor.com<br>bookings@carlomotor.ph</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-clock"></i>
+                <h3>Operating Hours</h3>
+                <p>Mon - Sat: 6:00 AM - 9:00 PM<br>Sunday: 7:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-motorcycle"></i> CARLO RENTAL MOTOR
+            </div>
+            <p>Ride Reliable • Pay Affordable • Go Anywhere</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p class="copyright">&copy; 2025 CARLO RENTAL MOTOR. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
